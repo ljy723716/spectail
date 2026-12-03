@@ -4,12 +4,6 @@
 
 <p><b>Training-Free Acceleration of Flow-Based VLA Inference<br>via Speculative Reuse of Discarded Actions</b></p>
 
-<p>
-  <img src="https://img.shields.io/badge/Paper-coming_soon-lightgrey?style=for-the-badge" alt="Paper">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-blue?style=for-the-badge" alt="License"></a>
-  <img src="https://img.shields.io/badge/Models-π0_|_π0.5_|_X--VLA-orange?style=for-the-badge" alt="Models">
-</p>
-
 </div>
 
 ## 🌟 Overview
