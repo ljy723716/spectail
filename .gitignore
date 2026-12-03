@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+checkpoints/
+outputs/
+*.egg-info/
+local_env.sh

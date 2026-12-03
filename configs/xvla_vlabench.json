@@ -1,0 +1,83 @@
+{
+  "model": "xvla",
+  "benchmark": "vlabench",
+  "checkpoint": "checkpoints/xvla_vlabench",
+  "horizon": 30,
+  "baseline_steps": 10,
+  "calibration_steps": 2,
+  "baselines": {
+    "window": 10,
+    "rti_dp": {
+      "rti_start": 0.2,
+      "binarize_gripper": false
+    },
+    "falcon": {
+      "eps": 0.015228283673650133,
+      "buffer_size": 5,
+      "t_min": 0.3,
+      "explore": 0.1,
+      "_eps_quantile": 0.9
+    },
+    "vla_rolling": {
+      "ace": "checkpoints/ace/xvla_vlabench.pt"
+    }
+  },
+  "model_options": {
+    "domain_id": 8
+  },
+  "spectail": {
+    "window": 10,
+    "t_r": 0.2,
+    "t_v": 0.8,
+    "threshold": [
+      0.14681105939712044,
+      0.1553068853691934,
+      0.1780691886611711,
+      0.20789814806214116,
+      0.20734670576890396,
+      0.2029662987237408,
+      0.21176522243471224,
+      0.2112922217476162,
+      0.20368887628635293,
+      0.20157222732076768
+    ],
+    "gripper_margin": 2,
+    "gripper_confidence": 0.2,
+    "gripper_stop": false,
+    "stable_steps": 2,
+    "sensitive_steps": 10,
+    "fine_steps": 10,
+    "orientation_rule": null,
+    "orientation_limit": null,
+    "keep_reused_orientation": false,
+    "metric": {
+      "distance_scale": [
+        0.16602471769178587,
+        0.14375747777579942,
+        0.11876510355721394,
+        0.4956698390293285,
+        0.7164039089766971,
+        0.6274536387031027,
+        0.5528107821891288,
+        0.4598759994529753,
+        0.26450128997359107
+      ]
+    },
+    "calibration": {
+      "phi": 108.21017687522223,
+      "Rc": [
+        0.0013567213698061791,
+        0.0014352336337854679,
+        0.0016455863376556874,
+        0.0019212439538091662,
+        0.0019161479239424646,
+        0.0018756673779193836,
+        0.001956980651449262,
+        0.001952609522034683,
+        0.0018823449158689365,
+        0.0018627843807445372
+      ],
+      "rounds": 800
+    }
+  }
+}

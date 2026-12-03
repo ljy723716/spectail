@@ -1,0 +1,24 @@
+[project]
+name = "spectail"
+version = "0.1.0"
+description = "SpecTail: training-free reuse of discarded action chunks for flow-matching VLAs"
+requires-python = ">=3.11"
+license = { text = "Apache-2.0" }
+dependencies = [
+    "openpi @ git+https://github.com/Physical-Intelligence/openpi.git@215abfb217dbac7d5f1273282331b9b1866c0479",
+    "openpi-client @ git+https://github.com/Physical-Intelligence/openpi.git@215abfb217dbac7d5f1273282331b9b1866c0479#subdirectory=packages/openpi-client",
+    "numpy",
+    "scipy",
+    "torch>=2.7",
+    "websockets",
+]
+
+[project.optional-dependencies]
+xvla = ["transformers", "pillow"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

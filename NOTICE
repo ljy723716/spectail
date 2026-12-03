@@ -1,0 +1,14 @@
+SpecTail
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This project uses or contains code from:
+
+- openpi (https://github.com/Physical-Intelligence/openpi), Apache License 2.0.
+  Used as a pinned dependency; the staged inference in src/spectail/models/openpi.py and the
+  pi0.5 LIBERO adapter in src/spectail/models/pi05_lerobot.py follow its PyTorch model code.
+- VLA-Rolling (https://github.com/ZJU-OmniAI/VLA-Rolling), commit 8fdc5d75d93cd779e5fc9add05a069763c23978f.
+  The files in src/spectail/compare/vla_rolling_upstream/ are copied unchanged. scripts/train_ace.py
+  and src/spectail/compare/ace_training.py are ported from its ACE training script
+  (scripts/finetune/libero_ace_finetune.py).
+- X-VLA (official Hugging Face checkpoints), loaded with trust_remote_code; no code is copied.
+- LeRobot pi0.5 LIBERO checkpoint and processing conventions (Apache License 2.0).
