@@ -6,6 +6,19 @@ batched action-head pass, and executes the actions that pass the check.
 
 ![SpecTail overview](assets/overview.png)
 
+## Results
+
+Success rate (%) / speedup over the base model (per-round latency, A100, batch size 1, torch.compile).
+LIBERO-Plus: 1000 tasks. VLABench: 10 primitive tasks x 50 episodes.
+
+| Method | π0 LIBERO-Plus | π0.5 LIBERO-Plus | X-VLA LIBERO-Plus | π0 VLABench | π0.5 VLABench | X-VLA VLABench |
+|---|---|---|---|---|---|---|
+| Base model (10 steps) | 72.0 / 1.00x | 84.8 / 1.00x | 69.7 / 1.00x | 51.2 / 1.00x | 61.9 / 1.00x | 20.0 / 1.00x |
+| RTI-DP | 22.7 / 1.27x | 58.4 / 1.29x | 69.7 / 1.80x | 14.2 / 1.25x | 3.9 / 1.34x | 19.2 / 2.13x |
+| Falcon | 58.3 / 1.04x | 84.4 / 0.96x | 69.6 / 0.86x | 27.1 / 0.99x | 22.7 / 0.88x | 18.2 / 0.95x |
+| VLA-Rolling | 61.3 / 1.00x | 82.7 / 0.96x | 70.0 / 1.28x | 13.4 / 1.00x | 5.4 / 0.96x | 19.6 / 1.32x |
+| **SpecTail** | 72.3 / 1.29x | 87.3 / 1.34x | 71.2 / 2.41x | 55.4 / 1.25x | 59.7 / 1.13x | 19.4 / 2.25x |
+
 This repository contains the method, the full-generation baseline, the comparison methods used in
 the paper (RTI-DP, Falcon, VLA-Rolling), the calibration of SpecTail's thresholds, and the LIBERO-Plus
 and VLABench evaluation clients.
